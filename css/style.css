@@ -1,0 +1,220 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: Montserrat;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    padding-top: 17px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #95E1D3;
+}
+
+.header__item {
+    padding-top: 32px;
+    padding-bottom: 8px;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #95E1D3;
+}
+
+.header__item:hover {
+    color: #F38181;
+}
+
+.header__item:focus {
+    color: #F38181;
+    border-bottom: 3px solid #F38181;
+}
+
+.header__menu {
+    gap: 55px;
+}
+
+.header__nav {
+    display: flex;
+}
+
+.services-container {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    margin: 0 auto;
+}
+
+.title-container {
+    display: block;
+    text-align: center;
+    padding: 68px 0 65px 0;
+}
+
+.services__subtitle,
+.team__subtitle {
+    font-family: Kaushan Script;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1,
+.team__title {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 30px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-variant: small-caps;
+    color: #333333;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.services__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px 105px;
+}
+
+.services__item {
+    width: calc((98% - 200px)/3);
+}
+
+.team__description {
+    display: block;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    padding: 45px 48px 27px 48px;
+    margin: 0 auto;
+    margin-bottom: 27px;
+}
+
+.team__list {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.team_container {
+    padding-top: 100px;
+}
+
+.line {
+    display: flex;
+    width: 45px;
+    height: 36px;
+    border-bottom: 2px solid #F38181;
+    margin: 0 auto;
+}
+
+.footer_container {
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid #B6B6B6;
+}
+
+.footer__text {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 22px 0 20px 0;
+}
+
+.text_akcent {
+    color: #F38181;
+}
+
+.footer__button {
+    margin-top: 10px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-variant: small-caps;
+    padding: 13px 38px 12px 38px;
+    background-color: #95E1D3;
+    text-transform: uppercase;
+    color: #fff;
+    border: 2px solid #95E1D3;
+    margin-left: 0;
+}
+.footer__button:hover,
+.footer__button:focus {
+    background-color: #F38181;
+}
+
+.footer__input {
+    font-family: Roboto;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 12px 145px 11px 10px;
+    margin-right: -5px;
+}
+
+.footer__input:hover,
+.footer__input:focus {
+    border-color: #F38181;
+}
+
+.team__name {
+    padding: 30px 0 10px 0;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-variant: small-caps;
+}
+
+.team__role {
+    font-family: Roboto;
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
